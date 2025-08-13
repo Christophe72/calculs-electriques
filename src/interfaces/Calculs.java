@@ -13,7 +13,7 @@ public interface Calculs {
 	 * 
 	 * @return la section du conducteur en mm²
 	 */
-	double calculerSection();
+	double calculerSection( );
 
 	/**
 	 * Effectue le calcul de la résistance du conducteur.
